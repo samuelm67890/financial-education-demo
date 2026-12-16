@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>France Financial Education Hub</title>
+<style>
+:root {
+  --navy:#10243a;
+  --blue:#1e5278;
+  --gold:#c49b52;
+  --light:#f3f6f9;
+  --white:#fff;
+  --text:#243447;
+  --muted:#64748b;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.65;
+}
+header {
+  background:var(--navy);
+  color:white;
+  padding:28px 7%;
+}
+.brand {font-size:22px;font-weight:bold;}
+.brand span {color:#e4c17d;}
+nav {margin-top:15px;display:flex;gap:18px;flex-wrap:wrap;}
+nav a {color:white;text-decoration:none;font-size:14px;}
+.notice {
+  background:#fff2d8;
+  color:#694b17;
+  padding:13px 7%;
+  font-size:13px;
+  font-weight:bold;
+  border-bottom:1px solid #e5cf9e;
+}
+.hero {
+  background:linear-gradient(120deg,#10243a,#285678);
+  color:white;
+  padding:65px 7%;
+}
+.hero h1 {font-size:clamp(30px,5vw,48px);max-width:750px;line-height:1.15;}
+.hero p {max-width:680px;color:#e1eaf2;}
+.container {max-width:1100px;margin:auto;padding:35px 20px;}
+h2 {color:var(--navy);margin-top:0;}
+h3 {color:var(--blue);}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:18px;
+}
+.card {
+  background:white;
+  border:1px solid #e0e6ec;
+  border-radius:12px;
+  padding:22px;
+  box-shadow:0 3px 12px #10243a0a;
+}
+.card p {color:var(--muted);}
+.tag {
+  color:#805b20;
+  font-size:12px;
+  font-weight:bold;
+  text-transform:uppercase;
+}
+.callout {
+  background:#e7f0f7;
+  border-left:4px solid var(--blue);
+  padding:17px;
+  margin:18px 0;
+}
+.warning {
+  background:#fff0ed;
+  border-left:4px solid #bd5144;
+  padding:17px;
+  margin:18px 0;
+}
+a {color:#1e5278;}
+.button {
+  display:inline-block;
+  padding:11px 16px;
+  background:var(--blue);
+  color:white;
+  border-radius:6px;
+  text-decoration:none;
+  margin-top:8px;
+}
+details {
+  background:white;
+  border:1px solid #e0e6ec;
+  border-radius:8px;
+  padding:15px;
+  margin:10px 0;
+}
+summary {font-weight:bold;cursor:pointer;color:var(--navy);}
+footer {
+  background:var(--navy);
+  color:#dce5ed;
+  padding:30px 7%;
+  font-size:13px;
+}
+.small {font-size:13px;color:var(--muted);}
+</style>
+</head>
+<body>
+
+<div class="notice">
+  INDEPENDENT FINANCIAL EDUCATION DEMONSTRATION —
+  NOT AN OFFICIAL BANQUE DE FRANCE WEBSITE.
+</div>
+
+<header>
+  <div class="brand">FRANCE <span>FINANCIAL EDUCATION</span></div>
+  <nav>
+    <a href="#learn">Learn</a>
+    <a href="#banking">Banking basics</a>
+    <a href="#security">Security</a>
+    <a href="#emergency">Emergency guidance</a>
+    <a href="#glossary">Glossary</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Understand banking. Protect your money. Make informed decisions.</h1>
+  <p>
+    An independent educational resource explaining the French financial
+    system, everyday banking, payment-card safety and how to verify
+    financial information.
+  </p>
+  <a class="button" href="#learn">Start learning</a>
+</section>
+
+<main class="container">
+
+<section id="learn">
+  <h2>1. Understanding the Banque de France</h2>
+  <p>
+    The Banque de France is France's central bank. It is part of the
+    Eurosystem, alongside the European Central Bank and the national
+    central banks of euro-area countries.
+  </p>
+  <div class="grid">
+    <article class="card">
+      <div class="tag">Central banking</div>
+      <h3>Monetary policy</h3>
+      <p>Contributes to implementing Eurosystem monetary policy, which influences financial conditions and price stability.</p>
+    </article>
+    <article class="card">
+      <div class="tag">Financial stability</div>
+      <h3>Monitoring the system</h3>
+      <p>Contributes to monitoring risks and supporting the stability of the French financial system.</p>
+    </article>
+    <article class="card">
+      <div class="tag">Public services</div>
+      <h3>Financial inclusion</h3>
+      <p>Provides certain public services that help people facing difficulties accessing basic banking services.</p>
+    </article>
+  </div>
+  <div class="callout">
+    <strong>Important distinction:</strong> Banque de France is not an
+    ordinary retail bank. It does not generally provide personal current
+    accounts or issue everyday debit cards. Personal cards are normally
+    issued by commercial banks or other authorised payment providers.
+  </div>
+  <p>
+    Official information:
+    <a href="https://www.banque-france.fr/" target="_blank" rel="noopener">
+      Banque de France official website
+    </a>.
+  </p>
+</section>
+
+<section id="banking">
+  <h2>2. Banking and debit-card basics</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>What is a debit card?</h3>
+      <p>A payment card generally linked to a payment account. Purchases and cash withdrawals are normally deducted from the available balance, subject to the card and account terms.</p>
+    </article>
+    <article class="card">
+      <h3>What is a PIN?</h3>
+      <p>A confidential personal identification number used to authenticate certain transactions. Never share it with another person.</p>
+    </article>
+    <article class="card">
+      <h3>What is a card issuer?</h3>
+      <p>The bank or authorised payment provider responsible for issuing and managing the payment card.</p>
+    </article>
+    <article class="card">
+      <h3>What is a bank statement?</h3>
+      <p>A record of account transactions, including payments, transfers, withdrawals and fees.</p>
+    </article>
+  </div>
+  <div class="callout">
+    <strong>Remember:</strong> A physical card alone does not prove that
+    an account is active, that funds are available, or that a payment
+    has been completed. Verify account information directly with the
+    actual card issuer.
+  </div>
+</section>
+
+<section id="security">
+  <h2>3. Protecting yourself from financial scams</h2>
+  <div class="warning">
+    <strong>Warning:</strong> Be cautious if someone asks you to send
+    money to a personal account to release, activate, unlock or deliver
+    a bank card. Verify any claimed fee independently with the actual
+    card issuer before paying.
+  </div>
+  <div class="grid">
+    <article class="card">
+      <h3>Protect your credentials</h3>
+      <p>Never disclose your PIN, password, CVV, one-time passcode or online banking login details.</p>
+    </article>
+    <article class="card">
+      <h3>Check suspicious messages</h3>
+      <p>Do not rely on telephone numbers or links contained in unexpected messages. Find official contact details independently.</p>
+    </article>
+    <article class="card">
+      <h3>Verify payment requests</h3>
+      <p>Ask the institution to explain the fee, its legal basis and the official payment method. Do not rely on screenshots alone.</p>
+    </article>
+  </div>
+</section>
+
+<section id="emergency">
+  <h2>4. Emergency and contact guidance</h2>
+  <p>For account or card problems, contact the organisation that actually issued your card.</p>
+
+  <div class="card">
+    <h3>Lost or stolen debit card</h3>
+    <ol>
+      <li>Contact your card issuer immediately using its verified emergency number or official app.</li>
+      <li>Ask the issuer to block the card.</li>
+      <li>Review recent account transactions.</li>
+      <li>Report transactions you did not authorise.</li>
+      <li>Keep the case reference and follow the issuer's instructions.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>Banque de France public contact information</h3>
+    <p><strong>Telephone in France:</strong> 34 14</p>
+    <p><strong>From abroad:</strong> +33 1 73 03 34 04</p>
+    <p><strong>Hours:</strong> Monday to Friday, 08:00–18:00 (French local time).</p>
+    <p class="small">These are general public contact details, not a substitute for your card issuer's emergency card-blocking service.</p>
+    <a class="button" href="https://www.banque-france.fr/fr/nous-contacter" target="_blank" rel="noopener">Verify official contact details</a>
+  </div>
+</section>
+
+<section id="updates">
+  <h2>5. Understanding official service updates</h2>
+  <p>
+    This demonstration does not receive live bank announcements or
+    account information. Always confirm service notices through the
+    institution's own website.
+  </p>
+  <div class="card">
+    <h3>How to verify an announcement</h3>
+    <ol>
+      <li>Visit the institution's official website by entering its address yourself.</li>
+      <li>Look for its news, announcements or contact section.</li>
+      <li>Check the publication date and the organisation responsible.</li>
+      <li>Contact the institution independently if the announcement requests money or personal information.</li>
+    </ol>
+    <a class="button" href="https://www.banque-france.fr/" target="_blank" rel="noopener">Visit official website</a>
+  </div>
+</section>
+
+<section id="glossary">
+  <h2>6. Financial glossary</h2>
+  <details>
+    <summary>Available balance</summary>
+    <p>The amount currently available for use in an account, taking account of relevant holds and pending transactions.</p>
+  </details>
+  <details>
+    <summary>Authorised transaction</summary>
+    <p>A payment or withdrawal that the account holder has consented to, according to applicable payment rules.</p>
+  </details>
+  <details>
+    <summary>Chargeback or payment dispute</summary>
+    <p>A process for challenging certain card transactions through the card issuer, subject to the applicable rules and deadlines.</p>
+  </details>
+  <details>
+    <summary>Two-factor authentication</summary>
+    <p>An additional security step requiring a second form of verification beyond a password.</p>
+  </details>
+  <details>
+    <summary>Fraudulent transaction</summary>
+    <p>A transaction made without the account holder's authorisation. Contact the issuer promptly if you suspect one.</p>
+  </details>
+</section>
+
+<section id="quiz">
+  <h2>7. Test your financial knowledge</h2>
+  <div class="card">
+    <p><strong>Question:</strong> Someone contacts you and requests a transfer to a personal account to activate your debit card. What should you do?</p>
+    <details>
+      <summary>Show the answer</summary>
+      <p>Do not send the money immediately. Independently contact the actual card issuer using verified contact details and ask whether the fee is genuine and how it should be paid.</p>
+    </details>
+  </div>
+  <div class="card">
+    <p><strong>Question:</strong> Does Banque de France normally issue everyday personal debit cards?</p>
+    <details>
+      <summary>Show the answer</summary>
+      <p>No. Banque de France is France's central bank, not a normal retail bank issuing everyday personal debit cards.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>France Financial Education Hub</strong>
+  <p>Independent educational demonstration. Not affiliated with,
+  endorsed by, or operated by Banque de France or the Eurosystem.</p>
+  <p>No banking login, account access, card activation, payment
+  collection or live account verification is provided here.</p>
+  <p>Educational content only. For official services, use the
+  institution's verified website and contact channels.</p>
+</footer>
+
+</body>
+</html>
